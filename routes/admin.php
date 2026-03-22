@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::middleware('guest')
   ->prefix('admin')
-  ->as('.admin')
+  ->as('admin.')
   ->group(function () {
 
     Route::get('register', [RegisteredUserController::class, 'create'])
